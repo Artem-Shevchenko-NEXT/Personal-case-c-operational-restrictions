@@ -34,8 +34,7 @@ function App() {
   return (
     <div className="container">
       <h1>Hello World!</h1>
-      <p>Staging Version</p>
-      <p>Frontend: React + Vite</p>
+      <p>Frontend tesst: React + Vite</p>
 
       <div className="backend-card">
         <h2>Backend Status (.NET 10)</h2>
@@ -60,6 +59,9 @@ function App() {
 
       <p>
         <Link to="/login">Go to login page</Link>
+      </p>
+      <p>
+        <Link to="/restrictions">Go to Overview page</Link>
       </p>
     </div>
   );
